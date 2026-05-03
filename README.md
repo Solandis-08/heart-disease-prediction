@@ -1,19 +1,19 @@
-# 💖 Heart Disease Prediction App
+# Heart Disease Prediction App
 
 A machine learning web app built using Streamlit to predict the risk of heart disease based on patient data.
 
-## 🚀 Features
+## Features
 
 * Real-time prediction
 * User-friendly interface
 * Probability-based risk analysis
 * Multiple ML models tested
 
-## 🧠 Model Used
+## Model Used
 
 * Logistic Regression (best performance)
 
-## 📊 Input Features
+## Input Features
 
 * Age
 * Blood Pressure
@@ -22,13 +22,13 @@ A machine learning web app built using Streamlit to predict the risk of heart di
 * Chest Pain Type
 * And more...
 
-## ▶️ How to Run
+## How to Run
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 📌 Author
+## Author
 
 Divyanka
